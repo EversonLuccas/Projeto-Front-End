@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liliê Ateliê</title>
+    <!--arquivo CSS-->>
+    <link rel="stylesheet" href="style.css"
+</head>
+<body>
+
+    <header>
+        <img src="logo horizontal (2).png" alt="logo da empresa" class="logo">
+        <h1>Nossas coleções</h1>
+        <p>Laços feitos à mão com carinho</p>
+    </header>
+
+    <!--Botões de Filtros-->
+    <nav class="filtros">
+        <button onclick="filtrarProdutos('Todos')" class="ativo">Todos</button>
+        <button onclick="filtrarProdutos('Ambos')">Ambos</button>
+        <button onclick="filtrarProdutos('Presilha')">Presilha</button>
+        <button onclick="filtrarProdutos('Faixa')">Faixa</button>
+    </nav>
+
+    <!--vitrine o javascript vai preencher automaticamente-->
+    <main id="vitrine-produtos" class="grade-produtos"> 
+        <!--os cards dos laços apareceram aqui-->
+    </main>
+
+    <footer>
+        <p>© 2026 - Catálogo Digital | Liliê Ateliê</p>
+    </footer>
+
+    <!--conectar o arquivo JavaScript-->
+    <script src="script.js"></script>
+</body>
+</html>
